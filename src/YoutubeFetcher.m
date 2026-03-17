@@ -10,7 +10,7 @@
   NSString* urlString = [NSString stringWithFormat:@"https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&q=%@&maxResults=5&key=AIzaSyD13KdlZXzJndcraDX0yhjyQ9zArtGqWdA", title];
   NSURL* url = [NSURL URLWithString:urlString];
   
-  [urlString writeToFile:@"/Users/christian/Downloads/test.txt" atomically:YES encoding:NSUTF8StringEncoding error:nil];
+  // [urlString writeToFile:@"/Users/christian/Downloads/test.txt" atomically:YES encoding:NSUTF8StringEncoding error:nil];
 
   if (!url) {
     NSLog(@"Invalid URL string.");
